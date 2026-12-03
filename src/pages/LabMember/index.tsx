@@ -38,8 +38,15 @@ const total = [
     hobby: null,
   },
 
-  // 博士后：暂无数据
-
+  // 博士后
+  {
+    name: 'Asep Budiman',
+    title: '博士后',
+    type: '博士后',
+    email: 'budiman@hnu.edu.cn',
+    desc: '2025年加入Chen Lab从事博士后研究员工作。个人 Research Gate 主页：https://www.researchgate.net/profile/Asep-Budiman-4',
+    hobby: '乒乓球',
+  },
   // 博士生
   {
     name: '阳扬',
@@ -66,6 +73,14 @@ const total = [
     hobby: '音乐、书法',
   },
   {
+    name: '张瑜',
+    title: '博士生',
+    type: '博士生',
+    email: 'zhangyu122@hnu.edu.cn',
+    desc: '2024级博士生，2021级硕士生，本科毕业于湖南大学',
+    hobby: '拉丁舞',
+  },
+  {
     name: '郑昕',
     title: '博士生',
     type: '博士生',
@@ -80,14 +95,6 @@ const total = [
     email: 'amyfu@hnu.edu.cn',
     desc: '2023级博士生，本科毕业于吉首大学、硕士毕业于湖南大学',
     hobby: '钢琴、绘画',
-  },
-  {
-    name: '张瑜',
-    title: '博士生',
-    type: '博士生',
-    email: 'zhangyu122@hnu.edu.cn',
-    desc: '2023级博士生，2021级硕士生，本科毕业于湖南大学',
-    hobby: '拉丁舞',
   },
   {
     name: '匡晨',
